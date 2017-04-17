@@ -43,10 +43,10 @@
 
 ## Developer Tools
 * [AWS CodeCommit](https://www.youtube.com/watch?v=46PRLMW8otg)
-* AWS CodeBuild
+* [AWS CodeBuild](https://www.youtube.com/watch?v=X8goIDjywiE)
 * [AWS CodeDeploy](https://www.youtube.com/watch?v=mR0713tHmr8)
 * [AWS CodePipeline](https://www.youtube.com/watch?v=YxcIj_SLflw)
-* AWS X-Ray
+* [AWS X-Ray](https://www.youtube.com/watch?v=rIyEjgG_yOA)
 * AWS Tools & SDKs
 
 ## Management Tools
@@ -55,9 +55,9 @@
 * AWS CloudTrail
 * AWS Config
 * [AWS OpsWorks](https://www.youtube.com/watch?v=BhNfhHXvhhc)
-* AWS Service Catalog
+* [AWS Service Catalog](https://www.youtube.com/watch?v=rve_WACMeg4)
 * [Trusted Advisor](https://www.youtube.com/watch?v=eJRSWT_krNE)
-* AWS Health
+* [AWS Health](https://www.youtube.com/watch?v=OMJK5XDGid8)
 * AWS Management Console
 * AWS Command Line Interface
 * [AWS Tools for Windows PowerShell](https://www.youtube.com/watch?v=T3QEWT5tEH8)

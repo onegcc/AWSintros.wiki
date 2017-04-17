@@ -36,10 +36,10 @@
 
 ## Migration
 * [AWS Database Migration Service](https://www.youtube.com/watch?v=ouia1Sc5QGo)
-* AWS Server Migration Service
+* [AWS Server Migration Service](https://www.youtube.com/watch?v=PuYSPJc8hf0)
 * AWS Schema Conversion Tool
 * AWS Import/Export
-* AWS Application Discovery Service
+* [AWS Application Discovery Service](https://www.youtube.com/watch?v=TYiqPrCA4fc)
 
 ## Developer Tools
 * [AWS CodeCommit](https://www.youtube.com/watch?v=46PRLMW8otg)
@@ -97,7 +97,7 @@
 * [Amazon Connect](https://www.youtube.com/watch?v=yT4DfaOxngI)
 
 ## Game Development
-* [Amazon Lumberyard](https://www.youtube.com/watch?v=QRMPq6hGTXI)
+* [Amazon Lumberyard](https://www.youtube.com/watch?v=EdU1s1FGTDY)
 * Amazon GameLift
 
 ## Mobile Services
@@ -105,7 +105,7 @@
 * [Amazon API Gateway](https://www.youtube.com/watch?v=ZFl3Qm-DBrg)
 * [Amazon Cognito](https://www.youtube.com/watch?v=abTy-Yyo6lI)
 * [AWS Device Farm](https://www.youtube.com/watch?v=21oIarLiAKU)
-* Amazon Mobile Analytics
+* [Amazon Mobile Analytics](https://www.youtube.com/watch?v=U84syIQb56k)
 * Amazon Pinpoint
 * AWS Mobile SDK for Android
 * AWS Mobile SDK for iOS
@@ -114,12 +114,12 @@
 * [Amazon SNS](https://www.youtube.com/watch?v=u5j1U3qFXDY)
 
 ## Application Services
-* Amazon API Gateway
+* [Amazon API Gateway](https://www.youtube.com/watch?v=ZFl3Qm-DBrg)
 * [Amazon Elastic Transcoder](https://www.youtube.com/watch?v=wSYHdt1TJVQ)
 * [Amazon SWF](https://www.youtube.com/watch?v=y7Mff1ceypo)
 * [AWS Step Functions](https://www.youtube.com/watch?v=Dh7h3lkpeP4)
 * Messaging
-* Amazon SNS
+* [Amazon SNS](https://www.youtube.com/watch?v=u5j1U3qFXDY)
 * [Amazon SES](https://www.youtube.com/watch?v=EKnK54TAKWg&t=71s)
 * Amazon SQS
 
@@ -130,6 +130,5 @@
 
 ## Desktop & App Streaming
 * [Amazon WorkSpaces](https://www.youtube.com/watch?v=SsXDDqlItTY)
-* Amazon WAM
+* [Amazon WAM](https://www.youtube.com/watch?v=SmPro7FR-tQ) (WorkSpaces Application Manager)
 * [Amazon AppStream](https://www.youtube.com/watch?v=Dx1d_9E2Zck)
-

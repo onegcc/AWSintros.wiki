@@ -18,23 +18,24 @@
 * [Amazon EFS](https://www.youtube.com/watch?v=6ZIPBC78U0s&t=64s)
 * [Amazon Glacier](https://www.youtube.com/watch?v=PUVX84xbwCI) 
 * [AWS Snowball](https://www.youtube.com/watch?v=9uc2DSZ1wL8)
+* [AWS Snowmobile](https://www.youtube.com/watch?v=8vQmTZTq7nw)
 * [AWS Storage Gateway](https://www.youtube.com/watch?v=DPyc0q4MYsM)
 
 ## Database
-* Amazon RDS
-* Amazon DynamoDB
-* Amazon ElastiCache
-* Amazon Redshift
+* [Amazon RDS](https://www.youtube.com/watch?v=yjH10T3Miag)
+* [Amazon DynamoDB](https://www.youtube.com/watch?v=oz-7wJJ9HZ0)
+* [Amazon ElastiCache](https://www.youtube.com/watch?v=8eD2eNljURE)
+* [Amazon Redshift](https://www.youtube.com/watch?v=UhQjSzdlO_g)
 
 ## Networking & Content Delivery
-* Amazon VPC
-* Amazon CloudFront
-* AWS Direct Connect
-* Elastic Load Balancing
-* Amazon Route 53
+* [Amazon VPC](https://www.youtube.com/watch?v=t7keOHhYYE0)
+* [Amazon CloudFront](https://www.youtube.com/watch?v=a20gFANDglg)
+* [AWS Direct Connect](https://www.youtube.com/watch?v=uP68iqyuqTg)
+* [Elastic Load Balancing](https://www.youtube.com/watch?v=8KQ8aLoxVi0&t=97s)
+* [Amazon Route 53](https://www.youtube.com/watch?v=Nm69KMWwH7s)
 
 ## Migration
-* AWS Database Migration Service
+* [AWS Database Migration Service](https://www.youtube.com/watch?v=ouia1Sc5QGo)
 * AWS Server Migration Service
 * AWS Schema Conversion Tool
 * AWS Import/Export

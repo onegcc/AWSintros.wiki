@@ -72,7 +72,7 @@
 * [AWS KMS](https://www.youtube.com/watch?v=wJSYd_vybiM)
 * [AWS Organizations](https://www.youtube.com/watch?v=8VKMrkKXu2w)
 * [AWS Shield](https://www.youtube.com/watch?v=TvNU0DzGYKU)
-* AWS WAF
+* [AWS WAF](https://www.youtube.com/watch?v=2Q9bdJFa3Iw)
 
 ## Analytics
 * [Amazon Athena](https://www.youtube.com/watch?v=-nnidKX_LMk)
@@ -115,21 +115,21 @@
 
 ## Application Services
 * Amazon API Gateway
-* Amazon Elastic Transcoder
-* Amazon SWF
-* AWS Step Functions
+* [Amazon Elastic Transcoder](https://www.youtube.com/watch?v=wSYHdt1TJVQ)
+* [Amazon SWF](https://www.youtube.com/watch?v=y7Mff1ceypo)
+* [AWS Step Functions](https://www.youtube.com/watch?v=Dh7h3lkpeP4)
 * Messaging
 * Amazon SNS
-* Amazon SES
+* [Amazon SES](https://www.youtube.com/watch?v=EKnK54TAKWg&t=71s)
 * Amazon SQS
 
 ## Business Productivity
-* Amazon WorkDocs
-* Amazon WorkMail
-* Amazon Chime
+* [Amazon WorkDocs](https://www.youtube.com/watch?v=8ETrqmbhnLw)
+* [Amazon WorkMail](https://www.youtube.com/watch?v=3Wq-ghtB0XQ)
+* [Amazon Chime](https://www.youtube.com/watch?v=tTcWTSUunTM)
 
 ## Desktop & App Streaming
-* Amazon WorkSpaces
+* [Amazon WorkSpaces](https://www.youtube.com/watch?v=SsXDDqlItTY)
 * Amazon WAM
-* Amazon AppStream
+* [Amazon AppStream](https://www.youtube.com/watch?v=Dx1d_9E2Zck)
 

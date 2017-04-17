@@ -42,76 +42,76 @@
 * AWS Application Discovery Service
 
 ## Developer Tools
-* AWS CodeCommit
+* [AWS CodeCommit](https://www.youtube.com/watch?v=46PRLMW8otg)
 * AWS CodeBuild
-* AWS CodeDeploy
-* AWS CodePipeline
+* [AWS CodeDeploy](https://www.youtube.com/watch?v=mR0713tHmr8)
+* [AWS CodePipeline](https://www.youtube.com/watch?v=YxcIj_SLflw)
 * AWS X-Ray
 * AWS Tools & SDKs
 
 ## Management Tools
 * Amazon CloudWatch
-* AWS CloudFormation
+* [AWS CloudFormation](https://www.youtube.com/watch?v=b-gwhQ6GPFQ)
 * AWS CloudTrail
 * AWS Config
-* AWS OpsWorks
+* [AWS OpsWorks](https://www.youtube.com/watch?v=BhNfhHXvhhc)
 * AWS Service Catalog
-* Trusted Advisor
+* [Trusted Advisor](https://www.youtube.com/watch?v=eJRSWT_krNE)
 * AWS Health
 * AWS Management Console
 * AWS Command Line Interface
-* AWS Tools for Windows PowerShell
+* [AWS Tools for Windows PowerShell](https://www.youtube.com/watch?v=T3QEWT5tEH8)
 
 ## Security, Identity, & Compliance
-* Identity & Access Management
-* Amazon Inspector
-* AWS Artifact
+* [Identity & Access Management](https://www.youtube.com/watch?v=Ul6FW4UANGc)
+* [Amazon Inspector](https://www.youtube.com/watch?v=wTnnnv3pUSM)
+* [AWS Artifact](https://www.youtube.com/watch?v=O307zdIOmWo)
 * AWS Certificate Manager
 * AWS Cloud HSM
-* AWS Directory Service
-* AWS KMS
-* AWS Organizations
-* AWS Shield
+* [AWS Directory Service](https://www.youtube.com/watch?v=XNTsmRe8k7Q)
+* [AWS KMS](https://www.youtube.com/watch?v=wJSYd_vybiM)
+* [AWS Organizations](https://www.youtube.com/watch?v=8VKMrkKXu2w)
+* [AWS Shield](https://www.youtube.com/watch?v=TvNU0DzGYKU)
 * AWS WAF
 
 ## Analytics
-* Amazon Athena
-* Amazon EMR
-* Amazon CloudSearch
-* Amazon Elasticsearch Service
-* Amazon Kinesis
-* Amazon Redshift
-* Amazon QuickSight
-* AWS Data Pipeline
+* [Amazon Athena](https://www.youtube.com/watch?v=-nnidKX_LMk)
+* [Amazon EMR](https://www.youtube.com/watch?v=S6Ja55n-o0M)
+* [Amazon CloudSearch](https://www.youtube.com/watch?v=eOVRt46RwT8)
+* [Amazon Elasticsearch Service](https://www.youtube.com/watch?v=Nf7kUikeVNM)
+* [Amazon Kinesis](https://www.youtube.com/watch?v=MbEfiX4sMXc&t=59s)
+* [Amazon Redshift](https://www.youtube.com/watch?v=AUvn49gey8Y&t=103s)
+* [Amazon QuickSight](https://www.youtube.com/watch?v=C_eT0xRNjCs)
+* [AWS Data Pipeline](https://www.youtube.com/watch?v=umcc-lf_rug)
 
 ## Artificial Intelligence
-* Amazon Lex (preview)
-* Amazon Polly
-* Amazon Rekognition
-* Amazon Machine Learning
+* [Amazon Lex](https://www.youtube.com/watch?v=ZdeK8HnhKQ8) (preview)
+* [Amazon Polly](https://www.youtube.com/watch?v=3dpie2rSrrc)
+* [Amazon Rekognition](https://www.youtube.com/watch?v=ttncG4gKIno)
+* [Amazon Machine Learning](https://www.youtube.com/watch?v=PAHU8tPA7xs)
 
 ## Internet of Things
-* AWS IoT
+* [AWS IoT](https://www.youtube.com/watch?v=N3-Az0OH5WM)
 
 ## Contact Center
-* Amazon Connect
+* [Amazon Connect](https://www.youtube.com/watch?v=yT4DfaOxngI)
 
 ## Game Development
-* Amazon Lumberyard
+* [Amazon Lumberyard](https://www.youtube.com/watch?v=QRMPq6hGTXI)
 * Amazon GameLift
 
 ## Mobile Services
-* AWS Mobile Hub
-* Amazon API Gateway
-* Amazon Cognito
-* AWS Device Farm
+* [AWS Mobile Hub](https://www.youtube.com/watch?v=MgpGROhgO8w)
+* [Amazon API Gateway](https://www.youtube.com/watch?v=ZFl3Qm-DBrg)
+* [Amazon Cognito](https://www.youtube.com/watch?v=abTy-Yyo6lI)
+* [AWS Device Farm](https://www.youtube.com/watch?v=21oIarLiAKU)
 * Amazon Mobile Analytics
 * Amazon Pinpoint
 * AWS Mobile SDK for Android
 * AWS Mobile SDK for iOS
 * AWS Mobile SDK for Unity
 * AWS Mobile SDK for Xamarin
-* Amazon SNS
+* [Amazon SNS](https://www.youtube.com/watch?v=u5j1U3qFXDY)
 
 ## Application Services
 * Amazon API Gateway

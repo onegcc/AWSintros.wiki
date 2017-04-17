@@ -37,7 +37,7 @@
 ## Migration
 * [AWS Database Migration Service](https://www.youtube.com/watch?v=ouia1Sc5QGo)
 * [AWS Server Migration Service](https://www.youtube.com/watch?v=PuYSPJc8hf0)
-* AWS Schema Conversion Tool
+* [AWS Schema Conversion Tool](https://www.youtube.com/watch?v=WlU3GusGqbE)
 * AWS Import/Export
 * [AWS Application Discovery Service](https://www.youtube.com/watch?v=TYiqPrCA4fc)
 

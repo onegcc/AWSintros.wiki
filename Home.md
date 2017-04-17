@@ -1,24 +1,24 @@
 # AWS Explainer Videos
 
 ## Compute
-* Amazon EC2
-* Amazon EC2 Container Registry
-* Amazon EC2 Container Service
-* Amazon Lightsail
-* Amazon VPC
-* AWS Batch
-* AWS Elastic Beanstalk
-* AWS Lambda
-* Auto Scaling
-* Elastic Load Balancing
+* [Amazon EC2](https://www.youtube.com/watch?v=TsRBftzZsQo)
+* [Amazon EC2 Container Service](https://www.youtube.com/watch?v=zBqjh61QcB4)
+* [Amazon EC2 Container Registry](https://www.youtube.com/watch?v=4t7Hbb3SS4Y)
+* [Amazon Lightsail](https://www.youtube.com/watch?v=pSMh-uJbMUk)
+* [Amazon VPC](https://www.youtube.com/watch?v=t7keOHhYYE0)
+* [AWS Batch](https://www.youtube.com/watch?v=T4aAWrGHmxQ)
+* [AWS Elastic Beanstalk](https://www.youtube.com/watch?v=SrwxAScdyT0)
+* [AWS Lambda](https://www.youtube.com/watch?v=eOBq__h4OJ4)
+* [Auto Scaling](https://www.youtube.com/watch?v=oglXFzUIPJQ)
+* [Elastic Load Balancing](https://www.youtube.com/watch?v=8KQ8aLoxVi0&t=97s)
 
 ## Storage
-* Amazon S3
-* Amazon EBS
-* Amazon EFS
-* Amazon Glacier 
-* AWS Snowball
-* AWS Storage Gateway
+* [Amazon S3](https://www.youtube.com/watch?v=77lMCiiMilo)
+* [Amazon EBS](https://www.youtube.com/watch?v=DKftR47Ljvw)
+* [Amazon EFS](https://www.youtube.com/watch?v=6ZIPBC78U0s&t=64s)
+* [Amazon Glacier](https://www.youtube.com/watch?v=PUVX84xbwCI) 
+* [AWS Snowball](https://www.youtube.com/watch?v=9uc2DSZ1wL8)
+* [AWS Storage Gateway](https://www.youtube.com/watch?v=DPyc0q4MYsM)
 
 ## Database
 * Amazon RDS

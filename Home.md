@@ -18,10 +18,12 @@
 * [Amazon EFS](https://www.youtube.com/watch?v=6ZIPBC78U0s&t=64s)
 * [Amazon Glacier](https://www.youtube.com/watch?v=PUVX84xbwCI) 
 * [AWS Snowball](https://www.youtube.com/watch?v=9uc2DSZ1wL8)
+* [AWS Snowball Edge](https://www.youtube.com/watch?v=g0GvriwXoe0)
 * [AWS Snowmobile](https://www.youtube.com/watch?v=8vQmTZTq7nw)
 * [AWS Storage Gateway](https://www.youtube.com/watch?v=DPyc0q4MYsM)
 
 ## Database
+* [Amazon Aurora](https://www.youtube.com/watch?v=Vs32sAPC4xE)
 * [Amazon RDS](https://www.youtube.com/watch?v=yjH10T3Miag)
 * [Amazon DynamoDB](https://www.youtube.com/watch?v=oz-7wJJ9HZ0)
 * [Amazon ElastiCache](https://www.youtube.com/watch?v=8eD2eNljURE)
@@ -56,12 +58,14 @@
 * [AWS CloudTrail](https://www.youtube.com/watch?v=t0e-mz_I2OU)
 * [AWS Config](https://www.youtube.com/watch?v=__HjFhXse-E)
 * [AWS OpsWorks](https://www.youtube.com/watch?v=BhNfhHXvhhc)
+* [Amazon EC2 Systems Manager](https://www.youtube.com/watch?v=Me2xbKzxbq8)
 * [AWS Service Catalog](https://www.youtube.com/watch?v=rve_WACMeg4)
 * [Trusted Advisor](https://www.youtube.com/watch?v=eJRSWT_krNE)
 * [AWS Health](https://www.youtube.com/watch?v=OMJK5XDGid8)
 * [AWS Management Console (Web)](https://www.youtube.com/watch?v=5wyPXcdjEZA)
 * [AWS Command Line Interface](https://www.youtube.com/watch?v=9sRw2w7gyH8)
 * [AWS Tools for Windows PowerShell](https://www.youtube.com/watch?v=T3QEWT5tEH8)
+* [AWS Managed Services](https://www.youtube.com/watch?v=OdumiJOFw9s)
 
 ## Security, Identity, & Compliance
 * [Identity & Access Management](https://www.youtube.com/watch?v=Ul6FW4UANGc)
@@ -84,6 +88,7 @@
 * [Amazon Redshift](https://www.youtube.com/watch?v=AUvn49gey8Y&t=103s)
 * [Amazon QuickSight](https://www.youtube.com/watch?v=C_eT0xRNjCs)
 * [AWS Data Pipeline](https://www.youtube.com/watch?v=umcc-lf_rug)
+* [AWS Glue](https://www.youtube.com/watch?v=PbjDZh6EY9w&t=42s)
 
 ## Artificial Intelligence
 * [Amazon Lex](https://www.youtube.com/watch?v=ZdeK8HnhKQ8) (preview)
@@ -93,6 +98,8 @@
 
 ## Internet of Things
 * [AWS IoT](https://www.youtube.com/watch?v=N3-Az0OH5WM)
+* [AWS Greengrass](https://www.youtube.com/watch?v=XQQjX8GTEko)
+* [AWS IoT Button](https://www.youtube.com/watch?v=Qbk2fnMmQ8k)
 
 ## Contact Center
 * [Amazon Connect](https://www.youtube.com/watch?v=yT4DfaOxngI)
@@ -141,7 +148,7 @@
 * Resource Groups Tagging API
 
 ## Additional Software & Services
-* AWS Billing and Cost Management: [Billing Reports](https://www.youtube.com/watch?v=15wXNl4T_bY) / [Cost Explorer](https://www.youtube.com/watch?v=LhfSsEo_FJk) / [Consolidated Billing](https://www.youtube.com/watch?v=snuCgFONr-Q&t=59s) / [AWS Pricing](https://www.youtube.com/watch?v=op_9NfAVedY)
+* AWS Billing and Cost Management: [Billing Reports](https://www.youtube.com/watch?v=15wXNl4T_bY) / [Cost Explorer](https://www.youtube.com/watch?v=LhfSsEo_FJk) / [Consolidated Billing](https://www.youtube.com/watch?v=snuCgFONr-Q&t=59s) / [Pricing](https://www.youtube.com/watch?v=op_9NfAVedY)
 * [AWS Marketplace](https://www.youtube.com/watch?v=rz7NHIJaObE&t=11s)
 * [AWS Support](https://www.youtube.com/watch?v=Ar3Q-cJehyg)
 * Alexa Top Sites

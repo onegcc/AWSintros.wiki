@@ -148,7 +148,7 @@
 * Resource Groups Tagging API
 
 ## Additional Software & Services
-* AWS Billing and Cost Management: [Billing Reports](https://www.youtube.com/watch?v=15wXNl4T_bY)/[Cost Explorer](https://www.youtube.com/watch?v=LhfSsEo_FJk)/[Consolidated Billing](https://www.youtube.com/watch?v=snuCgFONr-Q&t=59s)/[Pricing](https://www.youtube.com/watch?v=op_9NfAVedY)
+* AWS Billing and Cost Management: [Billing Reports](https://www.youtube.com/watch?v=15wXNl4T_bY)**/**[Cost Explorer](https://www.youtube.com/watch?v=LhfSsEo_FJk)**/**[Consolidated Billing](https://www.youtube.com/watch?v=snuCgFONr-Q&t=59s)**/**[Pricing](https://www.youtube.com/watch?v=op_9NfAVedY)
 * [AWS Marketplace](https://www.youtube.com/watch?v=rz7NHIJaObE&t=11s)
 * [AWS Support](https://www.youtube.com/watch?v=Ar3Q-cJehyg)
 * Alexa Top Sites

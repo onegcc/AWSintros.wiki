@@ -38,7 +38,8 @@
 * [AWS Database Migration Service](https://www.youtube.com/watch?v=ouia1Sc5QGo)
 * [AWS Server Migration Service](https://www.youtube.com/watch?v=PuYSPJc8hf0)
 * [AWS Schema Conversion Tool](https://www.youtube.com/watch?v=WlU3GusGqbE)
-* AWS Import/Export
+* [AWS Import/Export](https://www.youtube.com/watch?v=NWvVQUglzL4)
+* [AWS Import/Export Snowball](https://www.youtube.com/watch?v=-PqOwc3KURw&t=172s)
 * [AWS Application Discovery Service](https://www.youtube.com/watch?v=TYiqPrCA4fc)
 
 ## Developer Tools
@@ -50,16 +51,16 @@
 * AWS Tools & SDKs
 
 ## Management Tools
-* Amazon CloudWatch
+* [Amazon CloudWatch](https://www.youtube.com/watch?v=LSs_8G4N_1M)
 * [AWS CloudFormation](https://www.youtube.com/watch?v=b-gwhQ6GPFQ)
-* AWS CloudTrail
-* AWS Config
+* [AWS CloudTrail](https://www.youtube.com/watch?v=t0e-mz_I2OU)
+* [AWS Config](https://www.youtube.com/watch?v=__HjFhXse-E)
 * [AWS OpsWorks](https://www.youtube.com/watch?v=BhNfhHXvhhc)
 * [AWS Service Catalog](https://www.youtube.com/watch?v=rve_WACMeg4)
 * [Trusted Advisor](https://www.youtube.com/watch?v=eJRSWT_krNE)
 * [AWS Health](https://www.youtube.com/watch?v=OMJK5XDGid8)
-* AWS Management Console
-* AWS Command Line Interface
+* [AWS Management Console (Web)](https://www.youtube.com/watch?v=5wyPXcdjEZA)
+* [AWS Command Line Interface](https://www.youtube.com/watch?v=9sRw2w7gyH8)
 * [AWS Tools for Windows PowerShell](https://www.youtube.com/watch?v=T3QEWT5tEH8)
 
 ## Security, Identity, & Compliance
@@ -107,10 +108,10 @@
 * [AWS Device Farm](https://www.youtube.com/watch?v=21oIarLiAKU)
 * [Amazon Mobile Analytics](https://www.youtube.com/watch?v=U84syIQb56k)
 * [Amazon Pinpoint](https://www.youtube.com/watch?v=JuhNI6i5BDM)
-* AWS Mobile SDK for Android
+* [AWS Mobile SDK for Android](https://www.youtube.com/watch?v=kJap3OTbFuY)
 * AWS Mobile SDK for iOS
-* AWS Mobile SDK for Unity
-* AWS Mobile SDK for Xamarin
+* [AWS Mobile SDK for Unity](https://www.youtube.com/watch?v=dewI-gMpHto)
+* [AWS Mobile SDK for Xamarin](https://www.youtube.com/watch?v=WPjeuqa2Lcs)
 * [Amazon SNS](https://www.youtube.com/watch?v=u5j1U3qFXDY)
 
 ## Application Services

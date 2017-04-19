@@ -66,8 +66,8 @@
 * [Identity & Access Management](https://www.youtube.com/watch?v=Ul6FW4UANGc)
 * [Amazon Inspector](https://www.youtube.com/watch?v=wTnnnv3pUSM)
 * [AWS Artifact](https://www.youtube.com/watch?v=O307zdIOmWo)
-* AWS Certificate Manager
-* AWS Cloud HSM
+* [AWS Certificate Manager](https://www.youtube.com/watch?v=JbQbwum196g)
+* [AWS Cloud HSM](https://www.youtube.com/watch?v=BgBecjA-QlM)
 * [AWS Directory Service](https://www.youtube.com/watch?v=XNTsmRe8k7Q)
 * [AWS KMS](https://www.youtube.com/watch?v=wJSYd_vybiM)
 * [AWS Organizations](https://www.youtube.com/watch?v=8VKMrkKXu2w)
@@ -98,7 +98,7 @@
 
 ## Game Development
 * [Amazon Lumberyard](https://www.youtube.com/watch?v=EdU1s1FGTDY)
-* Amazon GameLift
+* [Amazon GameLift](https://www.youtube.com/watch?v=EXXOMSbos2s)
 
 ## Mobile Services
 * [AWS Mobile Hub](https://www.youtube.com/watch?v=MgpGROhgO8w)
@@ -106,7 +106,7 @@
 * [Amazon Cognito](https://www.youtube.com/watch?v=abTy-Yyo6lI)
 * [AWS Device Farm](https://www.youtube.com/watch?v=21oIarLiAKU)
 * [Amazon Mobile Analytics](https://www.youtube.com/watch?v=U84syIQb56k)
-* Amazon Pinpoint
+* [Amazon Pinpoint](https://www.youtube.com/watch?v=JuhNI6i5BDM)
 * AWS Mobile SDK for Android
 * AWS Mobile SDK for iOS
 * AWS Mobile SDK for Unity
@@ -121,7 +121,7 @@
 * Messaging
 * [Amazon SNS](https://www.youtube.com/watch?v=u5j1U3qFXDY)
 * [Amazon SES](https://www.youtube.com/watch?v=EKnK54TAKWg&t=71s)
-* Amazon SQS
+* [Amazon SQS](https://www.youtube.com/watch?v=rzMnQFmYZ0Q)
 
 ## Business Productivity
 * [Amazon WorkDocs](https://www.youtube.com/watch?v=8ETrqmbhnLw)

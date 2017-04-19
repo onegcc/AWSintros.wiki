@@ -133,3 +133,19 @@
 * [Amazon WorkSpaces](https://www.youtube.com/watch?v=SsXDDqlItTY)
 * [Amazon WAM](https://www.youtube.com/watch?v=SmPro7FR-tQ) (WorkSpaces Application Manager)
 * [Amazon AppStream](https://www.youtube.com/watch?v=Dx1d_9E2Zck)
+
+## AWS Management Console
+* Resource Groups
+* [Tags](https://www.youtube.com/watch?v=DAzL8EUrdUo)
+* [Tag Editor](https://www.youtube.com/watch?v=CUxpAHBN7LA)
+* Resource Groups Tagging API
+
+## Additional Software & Services
+* AWS Billing and Cost Management: [Billing Reports](https://www.youtube.com/watch?v=15wXNl4T_bY) / [Cost Explorer](https://www.youtube.com/watch?v=LhfSsEo_FJk) / [Consolidated Billing](https://www.youtube.com/watch?v=snuCgFONr-Q&t=59s) / [AWS Pricing](https://www.youtube.com/watch?v=op_9NfAVedY)
+* [AWS Marketplace](https://www.youtube.com/watch?v=rz7NHIJaObE&t=11s)
+* [AWS Support](https://www.youtube.com/watch?v=Ar3Q-cJehyg)
+* Alexa Top Sites
+* Alexa Web Information Service
+* [Amazon Silk](https://www.youtube.com/watch?v=LT4N0yEByM8)
+* Alexa Top Sites
+* [Amazon Alexa](https://www.youtube.com/watch?v=UOEIH2l9z7c)
